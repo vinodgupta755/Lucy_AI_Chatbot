@@ -9,7 +9,7 @@ st.set_page_config(
     initial_sidebar_state="collapsed"
 )
 
-BACKEND_URL = "http://localhost:3000"
+BACKEND_URL = "https://lucy-ai-chatbot.onrender.com"
 
 # Load CSS
 with open("assets/style.css", encoding="utf-8") as f:
