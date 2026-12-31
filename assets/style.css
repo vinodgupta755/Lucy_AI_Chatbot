@@ -1,0 +1,99 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+/* Global */
+.stApp {
+    background:
+        radial-gradient(ellipse at 50% 40%, rgba(100, 65, 190, 0.20), transparent 55%),
+        radial-gradient(ellipse at 10% 10%, rgba(50, 70, 150, 0.15), transparent 40%),
+        #080811;
+    color: #f5f3ff;
+    font-family: 'Inter', sans-serif;
+}
+
+/* Hide Streamlit branding */
+#MainMenu,
+footer,
+header[data-testid="stHeader"] {
+    visibility: hidden;
+}
+
+/* Main layout */
+.block-container {
+    max-width: 1050px;
+    padding-top: 2rem;
+    padding-bottom: 7rem;
+}
+
+/* Sidebar */
+section[data-testid="stSidebar"] {
+    background: rgba(13, 12, 27, 0.96);
+    border-right: 1px solid rgba(160, 130, 255, 0.12);
+}
+
+section[data-testid="stSidebar"] h2 {
+    color: #c4a8ff;
+    font-weight: 800;
+}
+
+/* Main heading */
+h1 {
+    color: #ffffff;
+    font-weight: 800;
+    letter-spacing: -1.5px;
+}
+
+/* Paragraphs */
+p {
+    color: #aaa8c2;
+}
+
+/* Chat messages */
+div[data-testid="stChatMessage"] {
+    background: rgba(25, 23, 44, 0.72);
+    border: 1px solid rgba(150, 120, 255, 0.14);
+    border-radius: 18px;
+    padding: 18px;
+    margin-bottom: 14px;
+    backdrop-filter: blur(15px);
+}
+
+/* Chat input */
+div[data-testid="stChatInput"] {
+    border: 1px solid rgba(150, 110, 255, 0.4);
+    border-radius: 18px;
+    background: rgba(20, 19, 38, 0.95);
+    box-shadow: 0 0 25px rgba(105, 67, 255, 0.12);
+}
+
+div[data-testid="stChatInput"] textarea {
+    color: white;
+}
+
+/* Buttons */
+.stButton button {
+    background: linear-gradient(135deg, #a78bfa, #7655db);
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-weight: 600;
+    transition: 0.25s ease;
+}
+
+.stButton button:hover {
+    background: linear-gradient(135deg, #c4b5fd, #9270ff);
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 20px rgba(130, 90, 255, 0.25);
+}
+
+/* Dividers */
+hr {
+    border-color: rgba(150, 120, 255, 0.15);
+}
+
+/* Selection */
+::selection {
+    background: #7655db;
+    color: white;
+}
